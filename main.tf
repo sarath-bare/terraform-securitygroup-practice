@@ -1,5 +1,5 @@
 resource "aws_security_group" "example_sg" {
-  name        = "example-security-group"
+  name        = "example-shahaecurity-group"
   description = "Allows HTTP and SSH traffic"
   vpc_id      = aws_vpc.main.id # Reference to a VPC resource
 
